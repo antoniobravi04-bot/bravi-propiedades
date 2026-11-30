@@ -900,6 +900,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://bravipropiedades.com.ar/propiedad?id=8116010d1b87c56a1a2d0ce2015d1a7b</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://images.mapaprop.app/photos/969/2619387/3305725t.jpg</image:loc>
+      <image:title>Local Comercial en Carlos Pellegrini, General Rodríguez</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://bravipropiedades.com.ar/propiedad?id=e851e011c7b4f75f7e2ea95acad3319d</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -987,16 +997,6 @@
     <image:image>
       <image:loc>https://images.mapaprop.app/photos/969/2620715/3316159t.jpg</image:loc>
       <image:title>Local Comercial en 2 de Abril 963, a metros de Av. San Martin</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://bravipropiedades.com.ar/propiedad?id=8116010d1b87c56a1a2d0ce2015d1a7b</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://images.mapaprop.app/photos/969/2619387/3305725t.jpg</image:loc>
-      <image:title>Local Comercial en Carlos Pellegrini, General Rodríguez</image:title>
     </image:image>
   </url>
   <url>
