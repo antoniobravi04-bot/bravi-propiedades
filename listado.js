@@ -103,6 +103,7 @@ function renderCards(props) {
           <a href="https://wa.me/5491162784642?text=${encodeURIComponent('Hola! Me interesa: ' + titulo + ' — https://bravipropiedades.com.ar/propiedad/' + (p.slug || p.id))}" target="_blank" rel="noopener" class="btn btn--sm btn--wapp" aria-label="WhatsApp" data-prop-id="${p.id}" data-prop-tipo="${p.tipo || ''}" data-prop-precio="${p.precio || ''}">
             ${waSVG}
           </a>
+          ${p.id === '1417e263ec721e46ee86b5c01d03180a' ? `<a href="/plano-acacias.html" target="_blank" rel="noopener" class="btn btn--sm btn--outline-dark" style="font-size:.78rem;padding:6px 12px">Ver plano</a>` : ''}
         </div>
       </div>
     </article>`;
