@@ -708,7 +708,7 @@
             <img id="dpHeroImg" src="${netlifyImg(imgs[0], 1200, 675)}" alt="${titulo}" />
             ${navBtns}
             <span style="position:absolute;top:14px;left:14px">${badge}</span>
-            ${p.precio ? `<div class="dp-gallery__price">${p.precio}</div>` : ''}
+            ${(p.precio && p.precioNum > 1) ? `<div class="dp-gallery__price">${p.precio}</div>` : ''}
           </div>
           ${thumbsHTML}
         </div>
