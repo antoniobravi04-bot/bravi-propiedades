@@ -20,6 +20,16 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://bravipropiedades.com.ar/propiedad?id=1b4709304e076071bb15f525606c40ce</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://images.mapaprop.app/photos/969/2620818/3317409t.jpg</image:loc>
+      <image:title>Departamento 2° D, 3 ambientes en Edificio Torresol, General Rodríguez</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://bravipropiedades.com.ar/propiedad?id=90abec85c8e6203c4451c3f02dce71cc</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
@@ -127,16 +137,6 @@
     <image:image>
       <image:loc>https://images.mapaprop.app/photos/969/2616187/3246440t.jpg</image:loc>
       <image:title>Fraccion 4HAS a 700 mts de Km 58 Autopista Acc. Oeste, Luján</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://bravipropiedades.com.ar/propiedad?id=1b4709304e076071bb15f525606c40ce</loc>
-    <lastmod>2026-12-02</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://images.mapaprop.app/photos/969/2620818/3317409t.jpg</image:loc>
-      <image:title>Departamento 2° D, 3 ambientes en Edificio Torresol, General Rodríguez</image:title>
     </image:image>
   </url>
   <url>
@@ -907,6 +907,16 @@
     <image:image>
       <image:loc>https://images.mapaprop.app/photos/969/149229/1392275t.jpg</image:loc>
       <image:title>Casa En Barrio Cerrado La Soberana Gral. Rodriguez</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://bravipropiedades.com.ar/propiedad?id=3469de08b1620d3e999868e4c1dc3dac</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://images.mapaprop.app/photos/969/2621246/3336239t.jpg</image:loc>
+      <image:title>Local Comercial en 2 de Abril 948 a metros de Av. España, General Rodríguez</image:title>
     </image:image>
   </url>
   <url>
