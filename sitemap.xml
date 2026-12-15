@@ -20,6 +20,16 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://bravipropiedades.com.ar/propiedad?id=90ab3aa100c419104e3abb2b9c806037</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://images.mapaprop.app/photos/969/2621694/3352323t.jpg</image:loc>
+      <image:title>Casa a la venta en Club de campo El Nacional, General Rodríguez</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://bravipropiedades.com.ar/propiedad?id=1b4709304e076071bb15f525606c40ce</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -346,7 +356,7 @@
     <priority>0.7</priority>
     <image:image>
       <image:loc>https://images.mapaprop.app/photos/969/161417/3255291t.jpg</image:loc>
-      <image:title>Departamento en Edificio Exclusivo en Hipólito Irigoyen, Cercania a Acc. Oeste, General Rodríguez</image:title>
+      <image:title>Departamento en Edificio Exclusivo en Hipólito Irigoyen, Cercania a Acc. Oeste, General Rodr��guez</image:title>
     </image:image>
   </url>
   <url>
@@ -607,16 +617,6 @@
     <image:image>
       <image:loc>https://images.mapaprop.app/photos/969/2611371/3158436t.jpg</image:loc>
       <image:title>Casa a reciclar en Balcarce N° 476</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://bravipropiedades.com.ar/propiedad?id=4acb28f6569232d9547752535873e592</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://images.mapaprop.app/photos/969/210543/2824834t.jpg</image:loc>
-      <image:title>Excelente casa en El Nacional  Ubicada  Lindero a la cancha de Golfprimer barrio consolidado y cercano. Los Escritores</image:title>
     </image:image>
   </url>
   <url>
@@ -950,16 +950,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://bravipropiedades.com.ar/propiedad?id=f1911b647af4d3050f3e9ce981f32205</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://images.mapaprop.app/photos/969/2620960/3331178t.jpg</image:loc>
-      <image:title>Local Comercial en Av. Italia 665, General Rodríguez</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://bravipropiedades.com.ar/propiedad?id=3469de08b1620d3e999868e4c1dc3dac</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
@@ -1097,16 +1087,6 @@
     <image:image>
       <image:loc>https://images.mapaprop.app/photos/969/2616601/3253669t.jpg</image:loc>
       <image:title>Departamento 3 ambientes en Edificio Spazio, General Rodríguez</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://bravipropiedades.com.ar/propiedad?id=cbfc0fc95f02d65993c68bfb51b75568</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <image:image>
-      <image:loc>https://images.mapaprop.app/photos/969/2618279/3285717t.jpg</image:loc>
-      <image:title>Local Comercial Ideal para estudios / consultorios en Carlos Pellegrini 1045, General Rodríguez</image:title>
     </image:image>
   </url>
   <url>
