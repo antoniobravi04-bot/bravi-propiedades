@@ -75,7 +75,7 @@ function renderCards(props) {
       titulo = [p.tipo, tp, p.ciudad || 'General Rodríguez'].filter(Boolean).join(' ') || 'Propiedad en General Rodríguez';
     }
     const hasMany   = p.imagenes && p.imagenes.length > 1;
-    const img0      = netlifyImg((p.imagenes && p.imagenes[0]) || p.imagen || FALLBACK_IMG, 600, 450);
+    const img0      = netlifyImg(p.imagen || (p.imagenes && p.imagenes[0]) || FALLBACK_IMG, 600, 450);
 
     const priceText  = (!p.precio || p.precio === 'Consultar' || p.precioNum <= 1 || (p.precioNum && p.precioNum < 1000 && p.moneda !== 'USD')) ? 'Consultar valor' : p.precio;
     const sliderBtns = hasMany ? `

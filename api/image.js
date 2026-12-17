@@ -1,8 +1,14 @@
-// Vercel Function — proxy de imágenes MapaProp (exigen Referer propio, bloquean hotlinking)
-module.exports = async function handler(req, res) {
-  const url = req.query && req.query.url;
-  if (!url || !/^https:\/\/images\.mapaprop\.app\//.test(url)) {
-    return res.status(400).send('URL inválida');
+// Vercel Edge Function — proxy de imágenes MapaProp
+// Edge Runtime: streaming, caching CDN automático con s-maxage.
+// La CDN de Vercel cachea la respuesta 7 días — cada imagen se proxya UNA sola vez.
+export const config = { runtime: 'edge' };
+
+export default async function handler(req) {
+  const { searchParams } = new URL(req.url);
+  const url = searchParams.get('url');
+
+  if (!url || !url.startsWith('https://images.mapaprop.app/')) {
+    return new Response('URL inválida', { status: 400 });
   }
 
   try {
@@ -12,14 +18,20 @@ module.exports = async function handler(req, res) {
         'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
       }
     });
+
     if (!upstream.ok) {
-      return res.status(upstream.status).send('Error al obtener imagen');
+      return new Response('Error al obtener imagen', { status: upstream.status });
     }
-    const buf = Buffer.from(await upstream.arrayBuffer());
-    res.setHeader('Content-Type', upstream.headers.get('content-type') || 'image/jpeg');
-    res.setHeader('Cache-Control', 'public, max-age=604800, immutable');
-    return res.status(200).send(buf);
+
+    return new Response(upstream.body, {
+      status: 200,
+      headers: {
+        'Content-Type': upstream.headers.get('content-type') || 'image/jpeg',
+        // s-maxage → Vercel CDN cachea 7 días; max-age → browser también cachea
+        'Cache-Control': 'public, max-age=604800, s-maxage=604800, stale-while-revalidate=86400, immutable',
+      }
+    });
   } catch (err) {
-    return res.status(500).send('Error: ' + err.message);
+    return new Response('Error: ' + err.message, { status: 500 });
   }
-};
+}
