@@ -20,6 +20,7 @@
     // Determinar contexto del botón
     let tipo = 'general';
     if (link.classList.contains('whatsapp-float'))              tipo = 'flotante';
+    else if (link.dataset.propId)                               tipo = 'ficha_propiedad';
     else if (link.classList.contains('btn--wapp'))              tipo = 'card_listado';
     else if (link.closest('.dp-card__actions'))                 tipo = 'ficha_propiedad';
     else if (link.closest('.contacto__info') || link.closest('#contacto')) tipo = 'seccion_contacto';
@@ -39,10 +40,12 @@
       property_price:  propPrecio,
     });
 
-    mp('Contact', {
-      content_category: 'whatsapp',
-      content_name:     tipo,
-    });
+    const contacto = { content_category: 'whatsapp', content_name: tipo };
+    if (propId) {
+      contacto.content_ids  = [propId];
+      contacto.content_type = 'product';
+    }
+    mp('Contact', contacto);
   });
 
   // ── Phone clicks ───────────────────────────────────────────────────────────

@@ -54,7 +54,15 @@ for (const p of props) {
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="refresh" content="0;url=${propUrl}" />
+  <!-- Redirige conservando fbclid y UTM, para que Meta atribuya la visita al anuncio. El píxel se dispara en propiedad.html. -->
+  <script>
+    (function () {
+      var q = new URLSearchParams(location.search);
+      q.set('id', '${p.id}');
+      location.replace('/propiedad?' + q.toString() + location.hash);
+    })();
+  </script>
+  <noscript><meta http-equiv="refresh" content="0;url=${propUrl}" /></noscript>
   <title>${esc(tituloFull)}</title>
 
   <!-- Open Graph — leídos por WhatsApp, Facebook, Telegram, LinkedIn -->
@@ -74,13 +82,8 @@ for (const p of props) {
   <meta name="twitter:image"       content="${esc(imagen)}" />
 
   <link rel="canonical" href="${esc(shareUrl)}" />
-  <!-- Facebook Pixel Code -->
-  <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js'); fbq('init', '814648241449659'); fbq('track', 'PageView');</script>
-  <noscript><img height="1" width="1" src="https://www.facebook.com/tr?id=814648241449659&ev=PageView&noscript=1"/></noscript>
-  <!-- End Facebook Pixel Code -->
 </head>
 <body>
-  <script>window.location.replace('${propUrl}');</script>
   <noscript>
     <p>Redirigiendo… <a href="${propUrl}">Ver propiedad</a></p>
   </noscript>
@@ -91,4 +94,4 @@ for (const p of props) {
   count++;
 }
 
-console.log(`✅ ${count} páginas de propiedad generadas en /p/`);
+console.log(`✅ ${count} páginas de propiedad generadas en /propiedad/`);
